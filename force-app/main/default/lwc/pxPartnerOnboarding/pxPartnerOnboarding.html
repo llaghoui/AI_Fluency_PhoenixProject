@@ -1,0 +1,107 @@
+<!--
+  @author       : Oumaima Arbani
+  @date         : 04-19-2026
+  @description  : 
+  @group        : NovAi
+-->
+<template>
+    <lightning-card title="Partner Registration" icon-name="standard:partner_fund">
+        <div class="slds-p-around_medium">
+
+            <!-- Language selector - only English and French, no Arabic -->
+            <div class="slds-m-bottom_medium">
+                <lightning-combobox name="language" label="Language / Langue" value={selectedLanguage}
+                    options={languageOptions} onchange={handleLanguageChange}>
+                </lightning-combobox>
+            </div>
+
+            <!-- Step 1: Company Info -->
+            <template if:true={isStepOne}>
+                <h2 class="slds-text-heading_small slds-m-bottom_small">
+                    {labels.companyInfo}
+                </h2>
+
+                <lightning-input label="Company Name" value={formData.companyName} onchange={handleCompanyNameChange}
+                    required>
+                </lightning-input>
+
+                <lightning-combobox label="Market" value={formData.market} options={marketOptions}
+                    onchange={handleMarketChange} required>
+                </lightning-combobox>
+
+                <!-- GDPR consent - only shows for EU markets -->
+                <template if:true={isEUMarket}>
+                    <div class="slds-box slds-theme_warning slds-m-top_medium">
+                        <p>GDPR Consent required for EU markets</p>
+                        <lightning-input type="checkbox" label="I consent to data processing under GDPR"
+                            checked={formData.gdprConsent} onchange={handleGDPRChange}>
+                        </lightning-input>
+                    </div>
+                </template>
+
+                <lightning-input label="Address" value={formData.address} onchange={handleAddressChange}>
+                </lightning-input>
+
+                <lightning-input label="City" value={formData.city} onchange={handleCityChange}>
+                </lightning-input>
+
+                <lightning-input label="Phone" type="tel" value={formData.phone} onchange={handlePhoneChange}>
+                </lightning-input>
+
+                <div class="slds-m-top_medium">
+                    <lightning-button label="Next / Suivant" variant="brand" onclick={goToStepTwo}>
+                    </lightning-button>
+                </div>
+            </template>
+
+            <!-- Step 2: Contact Info -->
+            <template if:true={isStepTwo}>
+                <h2 class="slds-text-heading_small slds-m-bottom_small">
+                    {labels.contactInfo}
+                </h2>
+
+                <lightning-input label="Contact First Name" value={formData.contactFirstName}
+                    onchange={handleContactFirstNameChange} required>
+                </lightning-input>
+
+                <lightning-input label="Contact Last Name" value={formData.contactLastName}
+                    onchange={handleContactLastNameChange} required>
+                </lightning-input>
+
+                <lightning-input type="email" label="Email" value={formData.contactEmail}
+                    onchange={handleContactEmailChange} required>
+                </lightning-input>
+
+                <div class="slds-m-top_medium">
+                    <lightning-button label="Retour" onclick={goToStepOne}>
+                    </lightning-button>
+                    &nbsp;
+                    <lightning-button label="Submit" variant="brand" onclick={submitRegistration}>
+                    </lightning-button>
+                </div>
+            </template>
+
+            <!-- Step 3: Document Upload -->
+            <template if:true={isStepThree}>
+                <h2 class="slds-text-heading_small slds-m-bottom_small">
+                    KYC Documents
+                </h2>
+
+                <!-- Document upload - incomplete implementation -->
+                <lightning-file-upload label="Upload KYC Documents" name="kycFileUploader" accept={acceptedFormats}
+                    record-id={accountId} onuploadfinished={handleUploadFinished} multiple>
+                </lightning-file-upload>
+
+                <template if:true={uploadedFiles.length}>
+                    <p class="slds-m-top_small">Uploaded: {uploadedFiles.length} file(s)</p>
+                </template>
+
+                <div class="slds-m-top_medium">
+                    <lightning-button label="Finish" variant="brand" onclick={finishRegistration}>
+                    </lightning-button>
+                </div>
+            </template>
+
+        </div>
+    </lightning-card>
+</template>

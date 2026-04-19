@@ -1,0 +1,48 @@
+<template>
+    <lightning-card title="Case Health Overview" icon-name="standard:insights">
+        <div class="slds-p-around_medium">
+            
+            <template if:true={isLoading}>
+                <lightning-spinner alternative-text="Loading..."></lightning-spinner>
+            </template>
+            
+            <template if:false={isLoading}>
+                <div class="slds-grid slds-gutters slds-m-bottom_medium">
+                    <div class="slds-col slds-size_1-of-4">
+                        <div class="slds-box slds-theme_default slds-text-align_center">
+                            <p class="slds-text-title">Open Cases</p>
+                            <p class="slds-text-heading_large">{metrics.openCases}</p>
+                        </div>
+                    </div>
+                    
+                    <div class="slds-col slds-size_1-of-4">
+                        <div class="slds-box slds-theme_warning slds-text-align_center">
+                            <p class="slds-text-title">Breached SLA</p>
+                            <p class="slds-text-heading_large">{metrics.breachedSLA}</p>
+                        </div>
+                    </div>
+                    
+                    <div class="slds-col slds-size_1-of-4">
+                        <div class="slds-box slds-theme_error slds-text-align_center">
+                            <p class="slds-text-title">Payment Errors</p>
+                            <p class="slds-text-heading_large">{metrics.paymentErrors}</p>
+                        </div>
+                    </div>
+                    
+                    <div class="slds-col slds-size_1-of-4">
+                        <div class="slds-box slds-theme_success slds-text-align_center">
+                            <p class="slds-text-title">Resolved Today</p>
+                            <p class="slds-text-heading_large">{metrics.resolvedToday}</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <template if:true={errorMessage}>
+                    <div class="slds-box slds-theme_error">
+                        {errorMessage}
+                    </div>
+                </template>
+            </template>
+        </div>
+    </lightning-card>
+</template>

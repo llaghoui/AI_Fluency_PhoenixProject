@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Payment_Cases_Morocco</fullName>
+    <columns>CASES.CASE_NUMBER</columns>
+    <columns>CASES.SUBJECT</columns>
+    <columns>PX_Payment_Reference__c</columns>
+    <columns>PX_Payment_Status__c</columns>
+    <columns>PX_Payment_Amount__c</columns>
+    <columns>PX_Last_Sync__c</columns>
+    <columns>CASES.STATUS</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>PX_Market__c</field>
+        <operation>equals</operation>
+        <value>Morocco</value>
+    </filters>
+    <filters>
+        <field>PX_Product_Category__c</field>
+        <operation>equals</operation>
+        <value>Mobile Payment,Bank Transfer</value>
+    </filters>
+    <label>Payment Cases — Morocco</label>
+</ListView>
