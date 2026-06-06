@@ -2,6 +2,7 @@
 <RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>PX_KYC_Case</fullName>
     <active>true</active>
+    <businessProcess>PX_Case_Process</businessProcess>
     <description>KYC verification and document requests</description>
     <label>KYC Case</label>
 </RecordType>

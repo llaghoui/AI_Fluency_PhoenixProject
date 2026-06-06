@@ -35,6 +35,7 @@
         <name>GenAiPromptTemplate</name>
     </types>
     <types>
+        <!-- TODO interview exercise: verify all Case page Lightning components are represented before deployment. -->
         <members>PXPartnerOnboarding</members>
         <members>PXPaymentStatus</members>
         <members>PXCaseHealth</members>
@@ -42,6 +43,7 @@
     </types>
     <types>
         <members>PowerCARD_API</members>
+        <members>Phoenix_Pricing_Mock</members>
         <name>NamedCredential</name>
     </types>
     <types>

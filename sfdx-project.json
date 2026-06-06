@@ -7,6 +7,6 @@
   ],
   "name": "phoenix-technologies",
   "namespace": "",
-  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sfdcLoginUrl": "https://storm-2d05f058119cac.my.salesforce.com ",
   "sourceApiVersion": "62.0"
 }

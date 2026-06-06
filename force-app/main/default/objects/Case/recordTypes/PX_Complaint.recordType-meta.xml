@@ -2,6 +2,7 @@
 <RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>PX_Complaint</fullName>
     <active>true</active>
+    <businessProcess>PX_Case_Process</businessProcess>
     <description>Formal complaints requiring escalation tracking</description>
     <label>Complaint</label>
     <picklistValues>
@@ -12,10 +13,6 @@
         </values>
         <values>
             <fullName>Phone</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Web</fullName>
             <default>false</default>
         </values>
     </picklistValues>
@@ -54,21 +51,6 @@
         </values>
         <values>
             <fullName>User didn%27t attend training</fullName>
-            <default>false</default>
-        </values>
-    </picklistValues>
-    <picklistValues>
-        <picklist>Type</picklist>
-        <values>
-            <fullName>Feature Request</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Problem</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Question</fullName>
             <default>false</default>
         </values>
     </picklistValues>

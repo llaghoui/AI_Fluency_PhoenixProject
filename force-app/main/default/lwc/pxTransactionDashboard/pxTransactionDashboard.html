@@ -1,0 +1,103 @@
+<template>
+    <lightning-card title="Transaction Dashboard" icon-name="standard:orders">
+        <div class="slds-p-around_medium">
+            <template if:true={isLoading}>
+                <lightning-spinner alternative-text="Loading transaction dashboard"></lightning-spinner>
+            </template>
+
+            <template if:true={hasDashboard}>
+                <div class="slds-grid slds-wrap slds-gutters slds-m-bottom_medium">
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                        <div class="slds-box slds-theme_default slds-m-bottom_small">
+                            <p class="slds-text-title">Payment / Transaction</p>
+                            <p class="slds-text-heading_small">{displayPaymentReference}</p>
+                            <p class="slds-text-body_small">{displayMarketProduct}</p>
+                        </div>
+                    </div>
+
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                        <div class="slds-box slds-theme_default slds-m-bottom_small">
+                            <p class="slds-text-title">Amount</p>
+                            <p class="slds-text-heading_small">{formattedAmount}</p>
+                            <p class="slds-text-body_small">Customer tier: {displayCustomerTier}</p>
+                            <p class="slds-text-body_small">Pricing tier: {displayPricingTier}</p>
+                        </div>
+                    </div>
+
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                        <div class="slds-box slds-theme_default slds-m-bottom_small">
+                            <p class="slds-text-title">Status</p>
+                            <lightning-badge label={displayStatus} class={statusClass}></lightning-badge>
+                            <p class="slds-text-body_small slds-m-top_x-small">Verification: {displayVerificationStatus}</p>
+                            <p class="slds-text-body_small">Last API update: {displayLastSync}</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="slds-box slds-theme_default slds-m-bottom_medium">
+                    <div class="slds-grid slds-wrap slds-gutters">
+                        <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                            <h3 class="slds-text-heading_small slds-m-bottom_small">Pricing Breakdown</h3>
+                            <dl class="slds-dl_horizontal">
+                                <dt class="slds-dl_horizontal__label">Base Fee:</dt>
+                                <dd class="slds-dl_horizontal__detail">{formattedBaseFee}</dd>
+
+                                <dt class="slds-dl_horizontal__label">Tax:</dt>
+                                <dd class="slds-dl_horizontal__detail">{formattedTaxAmount}</dd>
+
+                                <dt class="slds-dl_horizontal__label">Discount:</dt>
+                                <dd class="slds-dl_horizontal__detail">{formattedDiscountAmount}</dd>
+
+                                <dt class="slds-dl_horizontal__label">Total:</dt>
+                                <dd class="slds-dl_horizontal__detail">{formattedTotalAmount}</dd>
+                            </dl>
+                        </div>
+
+                        <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                            <h3 class="slds-text-heading_small slds-m-bottom_small">Quote Details</h3>
+                            <dl class="slds-dl_horizontal">
+                                <dt class="slds-dl_horizontal__label">Transaction:</dt>
+                                <dd class="slds-dl_horizontal__detail">{displayTransactionId}</dd>
+
+                                <dt class="slds-dl_horizontal__label">Pricing Tier:</dt>
+                                <dd class="slds-dl_horizontal__detail">{displayPricingTier}</dd>
+
+                                <dt class="slds-dl_horizontal__label">Verification:</dt>
+                                <dd class="slds-dl_horizontal__detail">{displayVerificationStatus}</dd>
+
+                                <dt class="slds-dl_horizontal__label">FX Rate:</dt>
+                                <dd class="slds-dl_horizontal__detail">{displayExchangeRate}</dd>
+
+                                <dt class="slds-dl_horizontal__label">Priced At:</dt>
+                                <dd class="slds-dl_horizontal__detail">{displayPricedAt}</dd>
+                            </dl>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="slds-box slds-theme_shade slds-m-bottom_medium">
+                    <p class="slds-text-title_caps">Improvement Space</p>
+                    <p>{dashboard.improvementNote}</p>
+                </div>
+
+                <div class="slds-box slds-theme_default slds-m-bottom_medium">
+                    <p class="slds-text-title_caps">Support Diagnostics</p>
+                    <p class="slds-text-body_small">Refresh attempts: {refreshCount}</p>
+                    <!-- TODO interview exercise: this exposes raw integration payload data directly in the UI. -->
+                    <pre>{rawDashboardPayload}</pre>
+                </div>
+
+                <lightning-button label="Refresh Dashboard" onclick={handleRefresh}></lightning-button>
+            </template>
+
+            <template if:true={errorMessage}>
+                <div class="slds-box slds-theme_error">
+                    {errorMessage}
+                    <template if:true={lastErrorObject}>
+                        <pre>{lastErrorObject}</pre>
+                    </template>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>
