@@ -10,10 +10,9 @@
     <filters>
         <field>PX_Market__c</field>
         <operation>equals</operation>
-        <value></value>
     </filters>
     <label>Unassigned Cases (no market)</label>
     <sharedTo>
-        <allInternalUsers />
+        <allInternalUsers></allInternalUsers>
     </sharedTo>
 </ListView>

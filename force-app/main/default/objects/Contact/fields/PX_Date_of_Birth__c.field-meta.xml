@@ -3,6 +3,7 @@
     <fullName>PX_Date_of_Birth__c</fullName>
     <label>Date of Birth</label>
     <required>false</required>
-    <trackTrending>false</trackTrending>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
     <type>Date</type>
 </CustomField>

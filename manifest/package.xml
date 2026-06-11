@@ -5,6 +5,8 @@
         <members>PX_CaseEscalationService</members>
         <members>PX_CaseRoutingService</members>
         <members>PX_DataResidencyService</members>
+        <members>PX_KYCDecisionService</members>
+        <members>PX_KYCVerificationService</members>
         <members>PX_PaymentIntegrationService</members>
         <members>PX_PaymentIntegrationServiceTest</members>
         <members>PX_PaymentWebhookHandler</members>
@@ -104,8 +106,10 @@
         <name>DashboardFolder</name>
     </types>
     <types>
+        <members>Phoenix_Case_Record_Page</members>
         <members>Phoenix_Technologies_Home</members>
         <members>Phoenix_Technologies_UtilityBar</members>
+        <members>Opportunity_Record_Page</members>
         <name>FlexiPage</name>
     </types>
     <types>
@@ -170,5 +174,5 @@
         <members>Phoenix_Project_Reports</members>
         <name>ReportFolder</name>
     </types>
-    <version>67.0</version>
+    <version>62.0</version>
 </Package>

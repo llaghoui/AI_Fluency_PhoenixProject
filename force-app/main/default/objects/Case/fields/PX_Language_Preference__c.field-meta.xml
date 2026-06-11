@@ -3,6 +3,8 @@
     <fullName>PX_Language_Preference__c</fullName>
     <label>Language Preference</label>
     <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
     <trackTrending>false</trackTrending>
     <type>Picklist</type>
     <valueSet>

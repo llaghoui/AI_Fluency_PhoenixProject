@@ -10,6 +10,6 @@
     <filterScope>Everything</filterScope>
     <label>Escalated Cases</label>
     <sharedTo>
-        <allInternalUsers />
+        <allInternalUsers></allInternalUsers>
     </sharedTo>
 </ListView>

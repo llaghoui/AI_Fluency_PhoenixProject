@@ -9,10 +9,26 @@
         <restricted>true</restricted>
         <valueSetDefinition>
             <sorted>false</sorted>
-            <value><fullName>Submitted</fullName><default>true</default><label>Submitted</label></value>
-            <value><fullName>Under Review</fullName><default>false</default><label>Under Review</label></value>
-            <value><fullName>Approved</fullName><default>false</default><label>Approved</label></value>
-            <value><fullName>Rejected</fullName><default>false</default><label>Rejected</label></value>
+            <value>
+                <fullName>Submitted</fullName>
+                <default>true</default>
+                <label>Submitted</label>
+            </value>
+            <value>
+                <fullName>Under Review</fullName>
+                <default>false</default>
+                <label>Under Review</label>
+            </value>
+            <value>
+                <fullName>Approved</fullName>
+                <default>false</default>
+                <label>Approved</label>
+            </value>
+            <value>
+                <fullName>Rejected</fullName>
+                <default>false</default>
+                <label>Rejected</label>
+            </value>
         </valueSetDefinition>
     </valueSet>
 </CustomField>

@@ -6,7 +6,7 @@
             <componentInstance>
                 <componentInstanceProperties>
                     <name>richTextValue</name>
-                    <value>&lt;h1&gt;Phoenix Technologies — Service Operations&lt;/h1&gt;&lt;p&gt;&lt;strong&gt;Markets:&lt;/strong&gt; Morocco, Tunisia, Algeria, Senegal, Côte d'Ivoire, Egypt&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Active Cases:&lt;/strong&gt; 147 open &lt;span style="color:#E24B4A"&gt;• 23 breached SLA&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;System Status:&lt;/strong&gt; &lt;span style="color:#E9A820"&gt;⚠ Payment integration errors detected (47 in last 24h)&lt;/span&gt;&lt;/p&gt;&lt;p&gt;Use the dashboard below to monitor case health across all markets.&lt;/p&gt;</value>
+                    <value>&lt;h1&gt;Phoenix Technologies — Service Operations&lt;/h1&gt;&lt;p&gt;&lt;strong&gt;Markets:&lt;/strong&gt; Morocco, Tunisia, Algeria, Senegal, Côte d&apos;Ivoire, Egypt&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Active Cases:&lt;/strong&gt; 147 open &lt;span style=&quot;color:#E24B4A&quot;&gt;• 23 breached SLA&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;System Status:&lt;/strong&gt; &lt;span style=&quot;color:#E9A820&quot;&gt;⚠ Payment integration errors detected (47 in last 24h)&lt;/span&gt;&lt;/p&gt;&lt;p&gt;Use the dashboard below to monitor case health across all markets.&lt;/p&gt;</value>
                 </componentInstanceProperties>
                 <componentName>flexipage:richText</componentName>
                 <identifier>briefing_rich_text</identifier>
@@ -16,6 +16,12 @@
             <componentInstance>
                 <componentName>pxCaseHealth</componentName>
                 <identifier>case_health_component</identifier>
+            </componentInstance>
+        </itemInstances>
+        <itemInstances>
+            <componentInstance>
+                <componentName>pxPartnerOnboarding</componentName>
+                <identifier>partner_onboarding_component</identifier>
             </componentInstance>
         </itemInstances>
         <name>main</name>

@@ -3,6 +3,8 @@
     <fullName>PX_Routed_DateTime__c</fullName>
     <label>Routed Date/Time</label>
     <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
     <trackTrending>false</trackTrending>
     <type>DateTime</type>
 </CustomField>
