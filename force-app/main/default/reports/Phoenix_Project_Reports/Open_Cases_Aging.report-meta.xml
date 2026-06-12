@@ -7,7 +7,7 @@
         <field>SUBJECT</field>
     </columns>
     <columns>
-        <field>CASE.PX_Market__c</field>
+        <field>Case.PX_Market__c</field>
     </columns>
     <columns>
         <field>STATUS</field>
@@ -21,12 +21,23 @@
     <filter>
         <criteriaItems>
             <column>STATUS</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>false</isUnlocked>
             <operator>notEqual</operator>
-            <value>Closed,Resolved</value>
+            <value>Closed</value>
         </criteriaItems>
+        <language>en_US</language>
     </filter>
     <format>Tabular</format>
     <name>Open Cases Aging</name>
+    <params>
+        <name>units</name>
+        <value>m</value>
+    </params>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
     <reportType>CaseList</reportType>
     <scope>organization</scope>
     <showDetails>true</showDetails>
@@ -34,4 +45,8 @@
     <showSubTotals>true</showSubTotals>
     <sortColumn>CREATED_DATE</sortColumn>
     <sortOrder>Asc</sortOrder>
+    <timeFrameFilter>
+        <dateColumn>CREATED_DATEONLY</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
 </Report>

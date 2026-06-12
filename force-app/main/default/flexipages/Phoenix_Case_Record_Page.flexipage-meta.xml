@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FlexiPage xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Case record page showing payment status and transaction dashboard</description>
+    <flexiPageRegions>
+        <name>leftsidebar</name>
+        <type>Region</type>
+    </flexiPageRegions>
+    <flexiPageRegions>
+        <itemInstances>
+            <componentInstance>
+                <componentName>pxPaymentStatus</componentName>
+                <identifier>payment_status_component</identifier>
+            </componentInstance>
+        </itemInstances>
+        <itemInstances>
+            <componentInstance>
+                <componentName>pxTransactionDashboard</componentName>
+                <identifier>transaction_dashboard_component</identifier>
+            </componentInstance>
+        </itemInstances>
+        <name>main</name>
+        <type>Region</type>
+    </flexiPageRegions>
+    <flexiPageRegions>
+        <name>rightsidebar</name>
+        <type>Region</type>
+    </flexiPageRegions>
+    <masterLabel>Phoenix Case Record Page</masterLabel>
+    <sobjectType>Case</sobjectType>
+    <template>
+        <name>flexipage:recordHomeThreeColTemplateDesktop</name>
+    </template>
+    <type>RecordPage</type>
+</FlexiPage>

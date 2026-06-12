@@ -17,6 +17,6 @@
     </filters>
     <label>All Open Cases</label>
     <sharedTo>
-        <allInternalUsers />
+        <allInternalUsers></allInternalUsers>
     </sharedTo>
 </ListView>

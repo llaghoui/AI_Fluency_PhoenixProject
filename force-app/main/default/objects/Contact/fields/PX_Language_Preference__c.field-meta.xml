@@ -3,14 +3,23 @@
     <fullName>PX_Language_Preference__c</fullName>
     <label>Language Preference</label>
     <required>false</required>
-    <trackTrending>false</trackTrending>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
     <type>Picklist</type>
     <valueSet>
         <restricted>true</restricted>
         <valueSetDefinition>
             <sorted>false</sorted>
-            <value><fullName>English</fullName><default>true</default><label>English</label></value>
-            <value><fullName>French</fullName><default>false</default><label>French</label></value>
+            <value>
+                <fullName>English</fullName>
+                <default>true</default>
+                <label>English</label>
+            </value>
+            <value>
+                <fullName>French</fullName>
+                <default>false</default>
+                <label>French</label>
+            </value>
         </valueSetDefinition>
     </valueSet>
 </CustomField>

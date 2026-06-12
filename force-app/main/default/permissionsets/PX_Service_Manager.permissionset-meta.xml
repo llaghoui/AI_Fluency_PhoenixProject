@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Service manager — full case management + delete, data export, user management</description>
     <hasActivationRequired>false</hasActivationRequired>
     <label>PX Service Manager</label>
-    <description>Service manager — full case management + delete, data export, user management</description>
     <objectPermissions>
         <allowCreate>true</allowCreate>
         <allowDelete>true</allowDelete>

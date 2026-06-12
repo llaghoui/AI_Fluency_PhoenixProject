@@ -37,6 +37,6 @@ IMPORTANT: For cases from Platinum or Gold customers, add a note that this case 
         <primaryModel>sfdc_ai__DefaultOpenAIGPT4</primaryModel>
         <status>Published</status>
     </templateVersions>
-    <type>flex</type>
+    <type>einstein_gpt__flex</type>
     <visibility>Global</visibility>
 </GenAiPromptTemplate>

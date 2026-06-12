@@ -9,11 +9,18 @@
             <column>RowCount</column>
         </chartSummaries>
         <chartType>HorizontalBar</chartType>
-        <groupingColumn>CASE.PX_Market__c</groupingColumn>
+        <enableHoverLabels>false</enableHoverLabels>
+        <expandOthers>true</expandOthers>
+        <groupingColumn>Case.PX_Market__c</groupingColumn>
         <location>CHART_BOTTOM</location>
+        <showAxisLabels>false</showAxisLabels>
+        <showPercentage>false</showPercentage>
+        <showTotal>false</showTotal>
+        <showValues>false</showValues>
         <size>Medium</size>
         <summaryAxisRange>Auto</summaryAxisRange>
         <textColor>#000000</textColor>
+        <textSize>12</textSize>
         <title>Cases by Market</title>
         <titleColor>#000000</titleColor>
         <titleSize>12</titleSize>
@@ -33,10 +40,14 @@
     <format>Summary</format>
     <groupingsDown>
         <dateGranularity>Day</dateGranularity>
-        <field>CASE.PX_Market__c</field>
+        <field>Case.PX_Market__c</field>
         <sortOrder>Asc</sortOrder>
     </groupingsDown>
     <name>Cases by Market</name>
+    <params>
+        <name>units</name>
+        <value>m</value>
+    </params>
     <params>
         <name>co</name>
         <value>1</value>

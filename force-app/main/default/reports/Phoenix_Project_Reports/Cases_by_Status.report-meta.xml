@@ -4,16 +4,27 @@
         <backgroundColor1>#FFFFFF</backgroundColor1>
         <backgroundColor2>#FFFFFF</backgroundColor2>
         <backgroundFadeDir>Diagonal</backgroundFadeDir>
-        <chartType>Donut</chartType>
-        <groupingColumn>STATUS</groupingColumn>
-        <legendPosition>Right</legendPosition>
-        <location>CHART_BOTTOM</location>
-        <size>Medium</size>
         <chartSummaries>
             <axisBinding>y</axisBinding>
             <column>RowCount</column>
         </chartSummaries>
+        <chartType>Donut</chartType>
+        <enableHoverLabels>false</enableHoverLabels>
+        <expandOthers>false</expandOthers>
+        <groupingColumn>STATUS</groupingColumn>
+        <legendPosition>Right</legendPosition>
+        <location>CHART_BOTTOM</location>
+        <showAxisLabels>false</showAxisLabels>
+        <showPercentage>false</showPercentage>
+        <showTotal>false</showTotal>
+        <showValues>false</showValues>
+        <size>Medium</size>
+        <summaryAxisRange>Auto</summaryAxisRange>
+        <textColor>#000000</textColor>
+        <textSize>12</textSize>
         <title>Cases by Status</title>
+        <titleColor>#000000</titleColor>
+        <titleSize>18</titleSize>
     </chart>
     <columns>
         <field>CASE_NUMBER</field>
@@ -22,7 +33,7 @@
         <field>SUBJECT</field>
     </columns>
     <columns>
-        <field>CASE.PX_Market__c</field>
+        <field>Case.PX_Market__c</field>
     </columns>
     <format>Summary</format>
     <groupingsDown>
@@ -31,6 +42,14 @@
         <sortOrder>Asc</sortOrder>
     </groupingsDown>
     <name>Cases by Status</name>
+    <params>
+        <name>units</name>
+        <value>m</value>
+    </params>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
     <reportType>CaseList</reportType>
     <scope>organization</scope>
     <showDetails>true</showDetails>

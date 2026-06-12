@@ -3,6 +3,7 @@
     <fullName>PX_Registration_Date__c</fullName>
     <label>Registration Date</label>
     <required>false</required>
-    <trackTrending>false</trackTrending>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
     <type>Date</type>
 </CustomField>
